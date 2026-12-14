@@ -11,7 +11,7 @@
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.10.1" />
     <PackageReference Include="xunit.runner.visualstudio" Version="4.0.0" PrivateAssets="all" />
     <PackageReference Include="xunit.v3" Version="4.0.1" />
-    <PackageReference Include="SilverAssertions.ApacheLicenseForever" Version="1.0.248.1071" />
+    <PackageReference Include="SilverAssertions.ApacheLicenseForever" Version="1.0.335.145" />
   </ItemGroup>
   <ItemGroup>
     <None Include="../../LICENSE" Link="Models/CodeBrix.Audio.MusicGeneration.MuPT/LICENSE" CopyToOutputDirectory="PreserveNewest" />
